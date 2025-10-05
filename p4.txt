@@ -1,0 +1,3 @@
+select count(*) as qty
+from products
+where price > 20 and price < 100;
